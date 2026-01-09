@@ -1,0 +1,15 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: #eee;
+}
+h1{
+    text-align: center;
+    font-size: 30px;
+}
+h2 a{
+    text-decoration: none;
+    color: black;
+}
